@@ -1,0 +1,14 @@
+*.bin
+*.hfst
+*.t1x.bin
+*.mode
+Makefile
+Makefile.in
+aclocal.m4
+autom4te.cache/
+config.*
+configure
+install-sh
+missing
+modes/
+.deps/

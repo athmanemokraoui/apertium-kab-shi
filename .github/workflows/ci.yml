@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Apertium toolchain
+        run: |
+          curl -sS https://apertium.projectjj.com/apt/install-nightly.sh | sudo bash
+          sudo apt-get install -y apertium-all-dev
+      - name: Validate bidix & transfer XML
+        run: |
+          lt-comp lr apertium-kab-shi.kab-shi.dix kab-shi.autobil.bin
+          lt-comp rl apertium-kab-shi.kab-shi.dix shi-kab.autobil.bin
+          apertium-validate-transfer apertium-kab-shi.kab-shi.t1x
+          apertium-preprocess-transfer apertium-kab-shi.kab-shi.t1x kab-shi.t1x.bin
+          apertium-validate-transfer apertium-kab-shi.shi-kab.t1x
+          apertium-preprocess-transfer apertium-kab-shi.shi-kab.t1x shi-kab.t1x.bin
+          apertium-validate-modes modes.xml
