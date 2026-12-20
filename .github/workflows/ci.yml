@@ -22,3 +22,5 @@ jobs:
           apertium-validate-transfer apertium-kab-shi.shi-kab.t1x
           apertium-preprocess-transfer apertium-kab-shi.shi-kab.t1x shi-kab.t1x.bin
           apertium-validate-modes modes.xml
+      - name: Run transfer regression tests
+        run: python3 tests/test_transfer.py
