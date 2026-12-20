@@ -22,6 +22,15 @@
     <sdef n="p3" c="3rd person"/>
     <sdef n="free" c="Free state"/>
     <sdef n="ann" c="Annexed state"/>
+    <sdef n="itg" c="Interrogative"/>
+    <sdef n="adv" c="Adverb"/>
+    <sdef n="rel" c="Relative"/>
+    <sdef n="dem" c="Demonstrative"/>
+    <sdef n="ind" c="Indefinite"/>
+    <sdef n="det" c="Determiner"/>
+    <sdef n="num" c="Numeral"/>
+    <sdef n="prox" c="Proximal"/>
+    <sdef n="dist" c="Distal"/>
   </sdefs>
   <section id="main" type="standard">
     <!-- Core shared nouns (verified lemmas) -->
@@ -55,5 +64,15 @@
     <e><p><l>ad<s n="prt"/><s n="irr"/></l><r>ad<s n="prt"/><s n="irr"/></r></p></e>
     <e r="RL"><p><l>ad<s n="prt"/><s n="irr"/></l><r>rad<s n="prt"/><s n="fut"/></r></p></e>
     <e><p><l>la<s n="prt"/><s n="impf"/></l><r>ar<s n="prt"/><s n="impf"/></r></p></e>
+
+    <!-- Batch 1: verified shared cognates & closed classes -->
+    <e><p><l>anwa<s n="prn"/><s n="itg"/><s n="m"/><s n="sg"/></l><r>manwa<s n="prn"/><s n="itg"/><s n="m"/><s n="sg"/></r></p></e>
+    <e><p><l>ass<s n="n"/><s n="m"/></l><r>ass<s n="n"/><s n="m"/></r></p></e>
+    <e><p><l>af<s n="vblex"/></l><r>af<s n="vblex"/></r></p></e>
+    <e><p><l>daɣen<s n="adv"/></l><r>daɣ<s n="adv"/></r></p></e>
+    <e><p><l>yiwen<s n="num"/><s n="m"/><s n="sg"/></l><r>yan<s n="num"/><s n="m"/><s n="sg"/></r></p></e>
+    <e><p><l>yiwet<s n="num"/><s n="f"/><s n="sg"/></l><r>yat<s n="num"/><s n="f"/><s n="sg"/></r></p></e>
+    <e><p><l>kra<s n="det"/><s n="ind"/></l><r>kra<s n="det"/><s n="ind"/></r></p></e>
+    <e><p><l>akk<s n="det"/><s n="ind"/></l><r>akkʷ<s n="det"/><s n="ind"/></r></p></e>
   </section>
 </dictionary>
