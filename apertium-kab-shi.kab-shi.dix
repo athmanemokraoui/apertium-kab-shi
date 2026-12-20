@@ -13,15 +13,6 @@
     <sdef n="fut" c="Future"/>
     <sdef n="impf" c="Imperfective"/>
     <sdef n="cnjsub" c="Subordinating conjunction"/>
-    <sdef n="m" c="Masculine"/>
-    <sdef n="f" c="Feminine"/>
-    <sdef n="sg" c="Singular"/>
-    <sdef n="pl" c="Plural"/>
-    <sdef n="p1" c="1st person"/>
-    <sdef n="p2" c="2nd person"/>
-    <sdef n="p3" c="3rd person"/>
-    <sdef n="free" c="Free state"/>
-    <sdef n="ann" c="Annexed state"/>
     <sdef n="itg" c="Interrogative"/>
     <sdef n="adv" c="Adverb"/>
     <sdef n="rel" c="Relative"/>
@@ -31,48 +22,47 @@
     <sdef n="num" c="Numeral"/>
     <sdef n="prox" c="Proximal"/>
     <sdef n="dist" c="Distal"/>
+    <sdef n="m" c="Masculine"/>
+    <sdef n="f" c="Feminine"/>
+    <sdef n="mf" c="Masculine/Feminine"/>
+    <sdef n="sg" c="Singular"/>
+    <sdef n="pl" c="Plural"/>
+    <sdef n="p1" c="1st person"/>
+    <sdef n="p2" c="2nd person"/>
+    <sdef n="p3" c="3rd person"/>
+    <sdef n="free" c="Free state"/>
+    <sdef n="ann" c="Annexed state"/>
   </sdefs>
   <section id="main" type="standard">
-    <!-- Core shared nouns (verified lemmas) -->
-    <e><p><l>argaz<s n="n"/><s n="m"/></l><r>argaz<s n="n"/><s n="m"/></r></p></e>
-    <e><p><l>tameṭṭut<s n="n"/><s n="f"/></l><r>tamɣart<s n="n"/><s n="f"/></r></p></e>
-    <e><p><l>afus<s n="n"/><s n="m"/></l><r>afus<s n="n"/><s n="m"/></r></p></e>
-    <e><p><l>axxam<s n="n"/><s n="m"/></l><r>tigmmi<s n="n"/><s n="f"/></r></p></e>
+    <!-- Core shared nouns (exact kab.automorf <-> shi.automorf tags) -->
+    <e><p><l>argaz<s n="n"/><s n="m"/><s n="sg"/></l><r>argaz<s n="n"/><s n="m"/><s n="sg"/><s n="free"/></r></p></e>
+    <e><p><l>tameṭṭut<s n="n"/><s n="f"/><s n="sg"/></l><r>tamɣart<s n="n"/><s n="f"/><s n="sg"/><s n="free"/></r></p></e>
+    <e><p><l>afus<s n="n"/><s n="m"/><s n="sg"/></l><r>afus<s n="n"/><s n="m"/><s n="sg"/><s n="free"/></r></p></e>
+    <e><p><l>axxam<s n="n"/><s n="m"/><s n="sg"/></l><r>tigmmi<s n="n"/><s n="f"/><s n="sg"/><s n="free"/></r></p></e>
+    <e><p><l>ass<s n="n"/><s n="m"/><s n="sg"/></l><r>ass<s n="n"/><s n="m"/><s n="sg"/><s n="free"/></r></p></e>
 
-    <!-- Core shared verbs (verified lemmas) -->
-    <e><p><l>ili<s n="vblex"/></l><r>ili<s n="vblex"/></r></p></e>
-    <e><p><l>ini<s n="vblex"/></l><r>ini<s n="vblex"/></r></p></e>
-    <e><p><l>ruḥ<s n="vblex"/></l><r>ddu<s n="vblex"/></r></p></e>
-    <e><p><l>eg<s n="vblex"/></l><r>g<s n="vblex"/></r></p></e>
-    <e><p><l>issin<s n="vblex"/></l><r>ssn<s n="vblex"/></r></p></e>
-    <e><p><l>bɣu<s n="vblex"/></l><r>iri<s n="vblex"/></r></p></e>
+    <!-- Core independent pronouns (exact kab <gen><nb> <-> shi <nb><gen>) -->
+    <e><p><l>nekk<s n="prn"/><s n="pers"/><s n="p1"/><s n="mf"/><s n="sg"/></l><r>nkki<s n="prn"/><s n="pers"/><s n="p1"/><s n="sg"/></r></p></e>
+    <e><p><l>kečč<s n="prn"/><s n="pers"/><s n="p2"/><s n="m"/><s n="sg"/></l><r>kyyi<s n="prn"/><s n="pers"/><s n="p2"/><s n="sg"/><s n="m"/></r></p></e>
+    <e><p><l>kemm<s n="prn"/><s n="pers"/><s n="p2"/><s n="f"/><s n="sg"/></l><r>kmmi<s n="prn"/><s n="pers"/><s n="p2"/><s n="sg"/><s n="f"/></r></p></e>
+    <e><p><l>netta<s n="prn"/><s n="pers"/><s n="p3"/><s n="m"/><s n="sg"/></l><r>ntta<s n="prn"/><s n="pers"/><s n="p3"/><s n="sg"/><s n="m"/></r></p></e>
+    <e><p><l>nettat<s n="prn"/><s n="pers"/><s n="p3"/><s n="f"/><s n="sg"/></l><r>nttat<s n="prn"/><s n="pers"/><s n="p3"/><s n="sg"/><s n="f"/></r></p></e>
+    <e><p><l>nekni<s n="prn"/><s n="pers"/><s n="p1"/><s n="mf"/><s n="pl"/></l><r>nkni<s n="prn"/><s n="pers"/><s n="p1"/><s n="pl"/></r></p></e>
+    <e><p><l>kunwi<s n="prn"/><s n="pers"/><s n="p2"/><s n="m"/><s n="pl"/></l><r>knni<s n="prn"/><s n="pers"/><s n="p2"/><s n="pl"/><s n="m"/></r></p></e>
+    <e><p><l>kunnemti<s n="prn"/><s n="pers"/><s n="p2"/><s n="f"/><s n="pl"/></l><r>knninti<s n="prn"/><s n="pers"/><s n="p2"/><s n="pl"/><s n="f"/></r></p></e>
+    <e><p><l>nutni<s n="prn"/><s n="pers"/><s n="p3"/><s n="m"/><s n="pl"/></l><r>ntni<s n="prn"/><s n="pers"/><s n="p3"/><s n="pl"/><s n="m"/></r></p></e>
+    <e><p><l>nutenti<s n="prn"/><s n="pers"/><s n="p3"/><s n="f"/><s n="pl"/></l><r>nttnti<s n="prn"/><s n="pers"/><s n="p3"/><s n="pl"/><s n="f"/></r></p></e>
 
-    <!-- Core independent pronouns -->
-    <e><p><l>nekk<s n="prn"/><s n="pers"/><s n="p1"/><s n="sg"/></l><r>nkki<s n="prn"/><s n="pers"/><s n="p1"/><s n="sg"/></r></p></e>
-    <e><p><l>kečč<s n="prn"/><s n="pers"/><s n="p2"/><s n="sg"/><s n="m"/></l><r>kyyi<s n="prn"/><s n="pers"/><s n="p2"/><s n="sg"/><s n="m"/></r></p></e>
-    <e><p><l>kemm<s n="prn"/><s n="pers"/><s n="p2"/><s n="sg"/><s n="f"/></l><r>kmmi<s n="prn"/><s n="pers"/><s n="p2"/><s n="sg"/><s n="f"/></r></p></e>
-    <e><p><l>netta<s n="prn"/><s n="pers"/><s n="p3"/><s n="sg"/><s n="m"/></l><r>ntta<s n="prn"/><s n="pers"/><s n="p3"/><s n="sg"/><s n="m"/></r></p></e>
-    <e><p><l>nettat<s n="prn"/><s n="pers"/><s n="p3"/><s n="sg"/><s n="f"/></l><r>nttat<s n="prn"/><s n="pers"/><s n="p3"/><s n="sg"/><s n="f"/></r></p></e>
-    <e><p><l>nekni<s n="prn"/><s n="pers"/><s n="p1"/><s n="pl"/></l><r>nkni<s n="prn"/><s n="pers"/><s n="p1"/><s n="pl"/></r></p></e>
-    <e><p><l>kunwi<s n="prn"/><s n="pers"/><s n="p2"/><s n="pl"/><s n="m"/></l><r>knni<s n="prn"/><s n="pers"/><s n="p2"/><s n="pl"/><s n="m"/></r></p></e>
-    <e><p><l>kunnemti<s n="prn"/><s n="pers"/><s n="p2"/><s n="pl"/><s n="f"/></l><r>knninti<s n="prn"/><s n="pers"/><s n="p2"/><s n="pl"/><s n="f"/></r></p></e>
-    <e><p><l>nutni<s n="prn"/><s n="pers"/><s n="p3"/><s n="pl"/><s n="m"/></l><r>ntni<s n="prn"/><s n="pers"/><s n="p3"/><s n="pl"/><s n="m"/></r></p></e>
-    <e><p><l>nutenti<s n="prn"/><s n="pers"/><s n="p3"/><s n="pl"/><s n="f"/></l><r>nttnti<s n="prn"/><s n="pers"/><s n="p3"/><s n="pl"/><s n="f"/></r></p></e>
-
-    <!-- Core particles (kab ur...ara <-> shi ur, kab ad <-> shi ad/rad, kab la <-> shi ar) -->
-    <e><p><l>ur<s n="prt"/><s n="neg"/></l><r>ur<s n="prt"/><s n="neg"/></r></p></e>
-    <e><p><l>ad<s n="prt"/><s n="irr"/></l><r>ad<s n="prt"/><s n="irr"/></r></p></e>
-    <e r="RL"><p><l>ad<s n="prt"/><s n="irr"/></l><r>rad<s n="prt"/><s n="fut"/></r></p></e>
-    <e><p><l>la<s n="prt"/><s n="impf"/></l><r>ar<s n="prt"/><s n="impf"/></r></p></e>
-
-    <!-- Batch 1: verified shared cognates & closed classes -->
-    <e><p><l>anwa<s n="prn"/><s n="itg"/><s n="m"/><s n="sg"/></l><r>manwa<s n="prn"/><s n="itg"/><s n="m"/><s n="sg"/></r></p></e>
-    <e><p><l>ass<s n="n"/><s n="m"/></l><r>ass<s n="n"/><s n="m"/></r></p></e>
-    <e><p><l>af<s n="vblex"/></l><r>af<s n="vblex"/></r></p></e>
+    <!-- Interrogatives, numerals, adverbs -->
+    <e><p><l>anwa<s n="prn"/></l><r>manwa<s n="prn"/><s n="itg"/><s n="m"/><s n="sg"/></r></p></e>
+    <e><p><l>yiwen<s n="num"/></l><r>yan<s n="num"/><s n="m"/><s n="sg"/></r></p></e>
+    <e><p><l>yiwen<s n="prn"/></l><r>yat<s n="num"/><s n="f"/><s n="sg"/></r></p></e>
     <e><p><l>daɣen<s n="adv"/></l><r>daɣ<s n="adv"/></r></p></e>
-    <e><p><l>yiwen<s n="num"/><s n="m"/><s n="sg"/></l><r>yan<s n="num"/><s n="m"/><s n="sg"/></r></p></e>
-    <e><p><l>yiwet<s n="num"/><s n="f"/><s n="sg"/></l><r>yat<s n="num"/><s n="f"/><s n="sg"/></r></p></e>
-    <e><p><l>kra<s n="det"/><s n="ind"/></l><r>kra<s n="det"/><s n="ind"/></r></p></e>
-    <e><p><l>akk<s n="det"/><s n="ind"/></l><r>akkʷ<s n="det"/><s n="ind"/></r></p></e>
+
+    <!-- Core particles (kab bare <prt> <-> shi sub-tagged <prt>) -->
+    <e><p><l>ur<s n="prt"/></l><r>ur<s n="prt"/><s n="neg"/></r></p></e>
+    <e><p><l>ad<s n="prt"/></l><r>ad<s n="prt"/><s n="irr"/></r></p></e>
+    <e r="RL"><p><l>ad<s n="prt"/></l><r>rad<s n="prt"/><s n="fut"/></r></p></e>
+    <e><p><l>la<s n="prt"/></l><r>ar<s n="prt"/><s n="impf"/></r></p></e>
   </section>
 </dictionary>
