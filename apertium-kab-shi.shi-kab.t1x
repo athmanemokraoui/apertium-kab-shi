@@ -4,12 +4,11 @@
     <def-cat n="nom">
       <cat-item tags="n.*"/>
     </def-cat>
+    <def-cat n="verb">
+      <cat-item tags="vblex.*"/>
+    </def-cat>
     <def-cat n="neg_prt">
       <cat-item lemma="ur" tags="prt.neg"/>
-    </def-cat>
-    <def-cat n="neg_post">
-      <cat-item lemma="ara" tags="prt.neg"/>
-      <cat-item lemma="ara" tags="adv.*"/>
     </def-cat>
   </section-def-cats>
   <section-def-attrs>
@@ -21,6 +20,28 @@
     <def-var n="dummy"/>
   </section-def-vars>
   <section-rules>
+    <rule comment="SHI ur + V -> KAB ur + V + ara (insert Kabyle postverbal neg2)">
+      <pattern>
+        <pattern-item n="neg_prt"/>
+        <pattern-item n="verb"/>
+      </pattern>
+      <action>
+        <out>
+          <lu>
+            <clip pos="1" side="tl" part="whole"/>
+          </lu>
+          <b pos="1"/>
+          <lu>
+            <clip pos="2" side="tl" part="whole"/>
+          </lu>
+          <b/>
+          <lu>
+            <lit v="ara"/>
+            <lit-tag v="prt.neg"/>
+          </lu>
+        </out>
+      </action>
+    </rule>
     <rule comment="Pass-through noun">
       <pattern>
         <pattern-item n="nom"/>
