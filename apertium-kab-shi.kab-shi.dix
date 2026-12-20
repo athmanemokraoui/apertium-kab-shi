@@ -72,6 +72,7 @@
     <!-- Verified plurals (kab <n><m><pl> <-> shi <n><m><pl><free>) -->
     <e><p><l>argaz<s n="n"/><s n="m"/><s n="pl"/></l><r>argaz<s n="n"/><s n="m"/><s n="pl"/><s n="free"/></r></p></e>
     <e><p><l>afus<s n="n"/><s n="m"/><s n="pl"/></l><r>afus<s n="n"/><s n="m"/><s n="pl"/><s n="free"/></r></p></e>
+    <e><p><l>tameṭṭut<s n="n"/><s n="f"/><s n="pl"/></l><r>tamɣart<s n="n"/><s n="f"/><s n="pl"/><s n="free"/></r></p></e>
 
     <!-- Verified core verbs (exact automorf tags) -->
     <!-- ili <-> ili -->
